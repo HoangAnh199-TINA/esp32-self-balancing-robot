@@ -41,7 +41,7 @@ This project develops a two-wheeled self-balancing robot based on the ESP32 micr
 
 <p align="center">
   <a href="https://youtu.be/zpD6lkdn5ZA">
-    <img src="https://img.youtube.com/vi/zpD6lkdn5ZA/maxresdefault.jpg"
+    <img src="images/BRobot_vid,png.png"
          alt="Self-Balancing Robot Demonstration"
          width="480">
   </a>
